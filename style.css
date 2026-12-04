@@ -1,0 +1,407 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7f5;
+    color: #20352b;
+}
+
+/* NAVBAR */
+
+header {
+    background: #123d2d;
+    padding: 18px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar h2 {
+    color: white;
+    font-size: 25px;
+}
+
+.navbar h2 span {
+    color: #a8e6a1;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #a8e6a1;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 390px;
+    background: linear-gradient(120deg, #123d2d, #26734e);
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #b8edaa;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: #b8edaa;
+}
+
+.hero p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #b8edaa;
+    color: #123d2d;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background: white;
+}
+
+/* MEMBERS SECTION */
+
+.members-section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.members-section h2,
+.about h2 {
+    font-size: 32px;
+    color: #164c35;
+}
+
+.subtitle {
+    color: #777;
+    margin-top: 12px;
+    margin-bottom: 35px;
+}
+
+.member-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.member-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.member-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background: #d9efdf;
+    color: #164c35;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.member-card h3 {
+    margin-top: 18px;
+    font-size: 20px;
+}
+
+.member-card p {
+    color: #777;
+    font-size: 14px;
+    margin: 10px 0 18px;
+}
+
+.member-card button {
+    display: block;
+    width: 100%;
+    border: none;
+    padding: 11px;
+    margin-top: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    background: #1d6846;
+    color: white;
+}
+
+.member-card button:hover {
+    background: #123d2d;
+}
+
+/* ABOUT */
+
+.about {
+    background: #e3eee5;
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 20px auto 0;
+    line-height: 1.8;
+    color: #58665d;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123d2d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 12px;
+}
+
+footer a {
+    color: #b8edaa;
+    text-decoration: none;
+}
+
+/* PROFILE MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    border: none;
+    background: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #123d2d;
+}
+
+.profile-title {
+    color: #1d6846;
+    margin-bottom: 20px;
+}
+
+.profile-info {
+    text-align: left;
+    line-height: 2;
+}
+
+.profile-info h3 {
+    color: #1d6846;
+    margin-top: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.profile-info p {
+    color: #555;
+    overflow-wrap: anywhere;
+}
+
+.profile-info a {
+    color: #1d6846;
+}
+
+.profile-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+    flex-wrap: wrap;
+}
+
+.profile-actions button,
+.profile-actions a {
+    border: none;
+    background: #1d6846;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .member-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 13px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .member-container {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        padding: 25px 18px;
+    }
+}
+
+/* PRINT RESUME */
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .modal,
+    .modal-content,
+    #profileDetails,
+    #profileDetails * {
+        visibility: visible;
+    }
+
+    .modal {
+        display: block !important;
+        position: absolute;
+        inset: 0;
+        padding: 0;
+        background: white;
+        overflow: visible;
+    }
+
+    .modal-content {
+        max-width: 100%;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .close-btn,
+    .profile-actions {
+        display: none !important;
+    }
+}
+.avatar {
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #d9efdf;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.resume-page {
+    background: white;
+    padding: 15px;
+    color: #222;
+    text-align: left;
+}
+
+.resume-page h1 {
+    color: #164c35;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.resume-page h3 {
+    color: #1d6846;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.resume-page p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.resume-page hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin-top: 12px;
+}

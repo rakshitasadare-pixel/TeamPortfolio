@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Portfolio | Biodata & Resume</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Team<span>Portfolio</span></h2>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#members">Members</a>
+            <a href="#about">About</a>
+            <a href="https://github.com/" target="_blank">GitHub</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">STUDENT TEAM PORTFOLIO</p>
+        <h1>Meet Our <span>Team</span></h1>
+        <p>
+            Discover our team members, their biodata,
+            educational qualifications, skills and resumes.
+        </p>
+        <a href="#members" class="hero-btn">Explore Members</a>
+    </div>
+</section>
+
+<section class="members-section" id="members">
+    <h2>Our Team Members</h2>
+    <p class="subtitle">Get to know our four team members</p>
+
+    <div class="member-container" id="memberContainer"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Our Website</h2>
+    <p>
+        This website is developed using HTML, CSS and JavaScript.
+        It displays the biodata and resumes of four team members
+        in a simple and professional format.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Team Portfolio | Designed by Our Team</p>
+    <a href="https://github.com/" target="_blank">
+        Visit GitHub
+    </a>
+</footer>
+
+<div id="profileModal" class="modal">
+    <div class="modal-content">
+        <button class="close-btn" onclick="closeProfile()">×</button>
+        <div id="profileDetails"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
